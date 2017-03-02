@@ -33,4 +33,8 @@ Home Page with GPS turned on:
 
 ![](https://github.com/AvinashTgk/Assignment6/blob/master/Documentation/location%20symbol.PNG)
 
+Maps Page:
+
+![](https://github.com/AvinashTgk/Assignment6/blob/master/Documentation/maps.PNG)
+
 
