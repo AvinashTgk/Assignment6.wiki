@@ -1,3 +1,14 @@
+Google Cardboard Application : 360 video viewer
+
+The following screens shows 360 video playing in the Google Cardboard Application.
+
+![](https://github.com/AvinashTgk/Assignment6/blob/master/Documentation/screen1.jpeg)
+
+![](https://github.com/AvinashTgk/Assignment6/blob/master/Documentation/screen2.jpeg)
+
+![](https://github.com/AvinashTgk/Assignment6/blob/master/Documentation/screen3.jpeg)
+
+
 Smart Watch Application
 
 Menu Page:
